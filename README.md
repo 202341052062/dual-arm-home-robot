@@ -26,7 +26,9 @@ python -B demo.py
 
 示例还会拒绝三角形外的 (100, 50)。这些数值用于演示检查方法，原型的定位精度和抓取成功率尚需实测。
 
-[坐标映射](dual-arm/calibration.py) · [独立检查点与越界测试](test_cases.py) · [实现说明与实验边界](dual-arm/README.md)
+**三个点选得太挤有什么影响？** 运行 `python -B layout.py`。固定同一块模拟平面和三个检查点，给第三个参考点的纵坐标都加上 1 像素。参考三角形的高从 100 像素降到 5 像素时，最大换算偏差从 0.0238 mm 增到 0.4000 mm。这个例子解释了为什么要把参考点分散开。
+
+[布局对照](layout.py) · [坐标映射](dual-arm/calibration.py) · [独立检查点与越界测试](test_cases.py) · [实现说明与实验边界](dual-arm/README.md)
 
 运行 `python -B verify.py` 即可完成所有测试与演示。
 

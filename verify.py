@@ -12,3 +12,4 @@ def run(*args):
 if __name__ == "__main__":
     run("-m", "unittest", "-v")
     run("demo.py")
+    run("layout.py")
