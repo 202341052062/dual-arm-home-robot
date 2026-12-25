@@ -1,6 +1,6 @@
 # 双剑合“臂”家庭机器人 · 从画面中的一个点到机械臂工作平面
 
-[![Offline checks](https://github.com/202341052062/dual-arm-home-robot/actions/workflows/check.yml/badge.svg)](https://github.com/202341052062/dual-arm-home-robot/actions/workflows/check.yml)　[项目图片与介绍](https://wangnan-robotics.partedtomato.chatgpt.site/#project-dual-arm) · [全部项目](https://github.com/202341052062/robotics-portfolio)
+[![Offline checks](https://github.com/202341052062/dual-arm-home-robot/actions/workflows/check.yml/badge.svg)](https://github.com/202341052062/dual-arm-home-robot/actions/workflows/check.yml)　[项目图片与介绍](https://202341052062.github.io/robotics-portfolio/#project-dual-arm) · [全部项目](https://github.com/202341052062/robotics-portfolio)
 
 **省级大创主持人**　ESP32 / K210 视觉 / PWM 舵机 / 平面标定
 
